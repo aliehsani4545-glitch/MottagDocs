@@ -33,6 +33,19 @@ The built-in "Om" (About) page states the tool's limits openly. For
 example, drawing a box over text **is not true redaction**, because the
 underlying text can still be copied.
 
+## Screenshots
+
+| Desktop | Phone (375 px) |
+|---|---|
+| ![MottagDocs on desktop](docs/screenshots/desktop.png) | ![Merge tool on a phone](docs/screenshots/mobile.jpg) |
+
+## Accessibility
+
+- All file pickers can be opened with the keyboard (Tab, then Enter or Space).
+- Files in the merge list can be reordered with arrow buttons as well as by dragging.
+- Text meets WCAG AA contrast, focus is always visible, and animations are
+  turned off when the system asks for reduced motion.
+
 ## Technology
 
 Vanilla HTML/CSS/JavaScript with these libraries embedded locally:
