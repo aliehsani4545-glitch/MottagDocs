@@ -1,8 +1,9 @@
 # MottagDocs — Offline Document Toolkit in a Single HTML File
 
-> **Status: working prototype (personal project).** Designed with privacy in
-> mind. It has not been security-reviewed or approved for use with
-> confidential data by any organisation.
+> **Status: independent prototype.** A personal project. It is not an official
+> or approved tool of any organisation, including any municipality. It is
+> designed with privacy in mind but has not been security-reviewed or
+> approved for use with confidential data.
 
 MottagDocs is a self-contained web page for everyday document tasks. It runs
 **entirely in the browser, with no network access**. Every library is
